@@ -1,0 +1,13 @@
+Id,firstName,lastName,salary,managerId
+100,John,CEO,150000,
+110,Sarah,Director,90000,100
+111,Mike,Director,95000,100
+120,Alice,Manager,55000,110
+121,Bob,Manager,52000,110
+122,Carol,Manager,48000,111
+130,David,TeamLead,42000,120
+131,Emma,TeamLead,40000,121
+140,Frank,Developer,35000,130
+141,Grace,Developer,36000,130
+142,Henry,Developer,34000,131
+150,Ivy,Junior,28000,140
